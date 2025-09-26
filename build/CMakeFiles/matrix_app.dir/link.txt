@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/matrix_app.dir/src/main.cpp.o -o matrix_app  libmatrix_lib.a 

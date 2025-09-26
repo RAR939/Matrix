@@ -1,0 +1,6 @@
+/home/antro/lab2/build/CMakeFiles/matrix_lib.dir
+/home/antro/lab2/build/CMakeFiles/matrix_app.dir
+/home/antro/lab2/build/CMakeFiles/test_app.dir
+/home/antro/lab2/build/CMakeFiles/test.dir
+/home/antro/lab2/build/CMakeFiles/edit_cache.dir
+/home/antro/lab2/build/CMakeFiles/rebuild_cache.dir

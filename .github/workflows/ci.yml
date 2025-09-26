@@ -1,0 +1,26 @@
+name: Matrix Calculator CI
+
+on: [push, pull_request]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Install dependencies
+      run: sudo apt-get update && sudo apt-get install -y g++ doxygen graphviz valgrind
+
+    - name: Build
+      run: |
+        g++ -std=c++17 -o matrix_app src/matrix.cpp src/main.cpp
+        g++ -std=c++17 -o test_app src/matrix.cpp src/test.cpp
+
+    - name: Run tests
+      run: ./test_app
+
+    - name: Run valgrind
+      run: valgrind --leak-check=full ./test_app
+
+    - name: Generate docs
+      run: doxygen Doxyfile
